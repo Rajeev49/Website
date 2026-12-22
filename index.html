@@ -64,17 +64,22 @@
     margin-bottom: 0 !important;
     min-height: auto !important;
     }
-	/* Fix About Me spacing */
-    #colorlib-main .colorlib-about {
-    padding-top: 10px !important;
-    padding-bottom: 10px !important;
-    min-height: 0 !important;
-    }
-
-    #colorlib-main .colorlib-about .colorlib-narrow-content{
+	/* Remove extra spacing inside About Me */
+#colorlib-main .colorlib-about .colorlib-narrow-content {
     padding-top: 0 !important;
     padding-bottom: 0 !important;
-    }
+}
+
+/* Reduce gap below Who Am I heading */
+#colorlib-main .colorlib-about .colorlib-heading {
+    margin-bottom: 20px !important;
+}
+
+/* Remove unnecessary bottom spacing */
+#colorlib-main .colorlib-about .row-bottom-padded-sm {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+}
     </style>
 
 	<!-- Modernizr JS -->
